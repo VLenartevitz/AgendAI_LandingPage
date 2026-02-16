@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgendAI — Agendamentos simples para você e seus clientes</title>
+  <meta name="description" content="Sistema de agendamentos: sua agenda online 24h, reservas por um clique, avisos por email e WhatsApp. Para professores, clínicas e profissionais.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="AgendAI - início">
+        <svg class="logo-icon" viewBox="0 0 160 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Arco relógio -->
+          <path d="M20 22 A 18 18 0 0 1 56 22" stroke="#2d2d2d" stroke-width="1.8" fill="none"/>
+          <path d="M26 18 v4 M32 16 v6 M38 15 v7 M44 16 v6 M50 18 v4" stroke="#2d2d2d" stroke-width="1.2"/>
+          <circle cx="38" cy="22" r="2.5" fill="#66C4D9"/>
+          <path d="M38 22 L44 16 M38 22 L46 20" stroke="#66C4D9" stroke-width="1.6" stroke-linecap="round"/>
+          <!-- Texto agendAi -->
+          <text x="68" y="38" font-family="Outfit, sans-serif" font-size="24" font-weight="600"><tspan fill="#2d2d2d">agend</tspan><tspan fill="#66C4D9">Ai</tspan></text>
+        </svg>
+      </a>
+      <nav class="nav">
+        <a href="#para-quem">Para quem</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#cta" class="btn btn-cta-header">Quero usar o AgendAI</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-tag">Sistema de agendamentos</p>
+          <h1 class="hero-title">Sua agenda disponível <em>a qualquer hora</em> para quem precisa agendar.</h1>
+          <p class="hero-desc">Do professor de inglês à clínica de psicologia: seus clientes veem horários livres, reservam com um clique e você recebe aviso por email, WhatsApp e na plataforma. Sem enrolação no WhatsApp.</p>
+          <a href="#cta" class="btn btn-primary">Começar a usar</a>
+        </div>
+        <div class="hero-visual">
+          <div class="mock-agenda">
+            <div class="mock-header">
+              <span class="mock-dot"></span>
+              <span class="mock-dot"></span>
+              <span class="mock-dot"></span>
+              <span class="mock-label">Agenda — AgendAI</span>
+            </div>
+            <div class="mock-week">
+              <span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span>
+            </div>
+            <div class="mock-slots">
+              <span class="slot">08:00</span>
+              <span class="slot free">09:00</span>
+              <span class="slot">10:00</span>
+              <span class="slot free">11:00</span>
+              <span class="slot free">14:00</span>
+              <span class="slot">15:00</span>
+              <span class="slot free">16:00</span>
+            </div>
+            <p class="mock-cta">Horários disponíveis → reservar</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="para-quem" class="section para-quem">
+      <div class="container">
+        <h2 class="section-title">Para quem é o AgendAI</h2>
+        <p class="section-intro">Qualquer profissional ou negócio que agenda horários com clientes.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">📚</div>
+            <h3>Professores e mentores</h3>
+            <p>Professor de inglês, matemática, música ou qualquer aula particular: gerencie as aulas dos seus alunos em um só lugar. Eles veem quando você está livre e reservam sem te encher no WhatsApp.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🩺</div>
+            <h3>Clínicas e consultórios</h3>
+            <p>Clínica de psicologia, nutrição, fisioterapia, médicos: uma agenda única, horários disponíveis sempre visíveis e reservas que chegam por email, WhatsApp e na plataforma.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">✂️</div>
+            <h3>Prestadores de serviço</h3>
+            <p>Barbearia, salão, personal trainer, consultor: quem precisa agendar vê os horários, escolhe e confirma. Você só confere e organiza tudo na plataforma.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="section como-funciona">
+      <div class="container">
+        <h2 class="section-title">Como funciona</h2>
+        <p class="section-intro">Cliente acessa a agenda, você recebe o aviso e gerencia tudo na plataforma.</p>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <div>
+              <h3>Agenda sempre disponível</h3>
+              <p>Seus clientes acessam o link da sua agenda a qualquer hora e veem só os horários que você deixou livres.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <div>
+              <h3>Reserva com um clique</h3>
+              <p>Eles escolhem o horário e confirmam. Você não precisa ficar combinando pelo WhatsApp.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <div>
+              <h3>Avisos na hora</h3>
+              <p>Você recebe o pedido por <strong>email</strong>, <strong>mensagem no WhatsApp</strong> e <strong>aviso na plataforma</strong>. Tudo centralizado.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">4</span>
+            <div>
+              <h3>Gestão na plataforma</h3>
+              <p>Confirme, remarcar ou cancelar: todo o gerenciamento de horários fica na plataforma, sem bagunça.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="beneficios" class="section beneficios">
+      <div class="container">
+        <h2 class="section-title">Por que usar o AgendAI</h2>
+        <ul class="benefit-list">
+          <li><strong>Agenda 24h</strong> — Cliente vê horários disponíveis quando quiser.</li>
+          <li><strong>Reserva rápida</strong> — Um clique para o cliente; aviso na hora para você.</li>
+          <li><strong>Email + WhatsApp + plataforma</strong> — Você não perde nenhuma reserva.</li>
+          <li><strong>Menos WhatsApp</strong> — Menos “oi, tem horário?” e mais organização.</li>
+          <li><strong>Tudo em um lugar</strong> — Gerencie horários, confirmações e remarcações na plataforma.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="cta" class="section cta">
+      <div class="container cta-inner">
+        <h2 class="cta-title">Pronto para organizar sua agenda?</h2>
+        <p class="cta-desc">Use o AgendAI e deixe seus clientes reservarem horários a qualquer hora, com avisos direto para você.</p>
+        <a href="#" class="btn btn-primary btn-large">Quero usar o AgendAI</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-brand">AgendAI</p>
+      <p class="footer-copy">Sistema de agendamentos para profissionais e negócios.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
